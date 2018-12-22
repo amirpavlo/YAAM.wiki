@@ -54,3 +54,9 @@ In Manage mode, new assets can be created and added via YAAM to the asset direct
 # Graphical User Interface
 ## Manage GUI
 ![YAAM Manage Mode](https://github.com/amirpavlo/YAAM/blob/master/Docs/YAAM_GUI.jpg)
+
+## Browse GUI
+![YAAM Browse Mode](https://github.com/amirpavlo/YAAM/blob/master/Docs/YAAM_GUI2.jpg)
+
+## Blend Import Specifics
+![Blend Import](https://github.com/amirpavlo/YAAM/blob/master/Docs/YAAM_GUI3.jpg)
