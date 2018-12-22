@@ -53,4 +53,4 @@ In Manage mode, new assets can be created and added via YAAM to the asset direct
 
 # Graphical User Interface
 ## Manage GUI
-![YAAM Manage Mode](https://drive.google.com/open?id=19_WgEkt0cgSBsbK7wIic968MijpfwxQa)
+![YAAM Manage Mode](https://github.com/amirpavlo/YAAM/blob/master/Docs/YAAM_GUI.jpg)
